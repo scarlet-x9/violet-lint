@@ -1,2 +1,5 @@
 # violet-lint
-Lightweight Kubernetes utilities and helpers (violet-lint)
+
+Lightweight `Kubernetes` utilities maintained by @scarlet-x9.
+
+- Focus: Prototypes that get thrown away on purpose.
